@@ -24,7 +24,6 @@ img{
     width: 5%;
     height: 5%;
     object-fit: cover;
-    border-radius: 100%;
 }
 nav{
     display: flex;
