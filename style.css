@@ -1,0 +1,137 @@
+body {
+  margin: 0;
+  background: var(--background);
+  color: var(--text);
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+.main {
+    width: 100%;
+    height: 10%;
+}
+.header {
+    width: 100%;
+    height: 10%;
+    background: #18b8f8df;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.container {
+  width: min(1120px, calc(100% - 40px));
+  margin-inline: auto;
+}
+img{
+    width: 5%;
+    height: 5%;
+    object-fit: cover;
+    border-radius: 100%;
+}
+nav{
+    display: flex;
+    gap: 30px;
+}
+
+nav a{
+    position: relative;
+    text-decoration: none;
+    color: #444;
+    font-weight: 500;
+    font-size: 18px;
+    padding-bottom: 8px;
+    transition: all 0.35s ease;
+}
+.nav-right{
+    display:flex;
+    align-items:center;
+    gap:30px;   /* Space between menu and buttons */
+}
+
+.nav-buttons{
+    display:flex;
+    gap:15px;
+}
+
+.login-btn,.signup-btn,.primary-btn,.contact button{
+  padding:12px 22px;
+  border:none;
+  border-radius:10px;
+  cursor:pointer;
+  font-weight:600;
+}
+
+.login-btn{
+  background:#fff;
+  border:2px solid #4f46e5;
+  color:#4f46e5;
+}
+
+.signup-btn,.primary-btn,.contact button{
+  background:#4f46e5;
+  color:#fff;
+}
+
+
+.hero{
+  min-height:400px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:80px;
+  background:linear-gradient(135deg,#eef4ff,#dbeafe,#c7d2fe);
+}
+
+.hero-left,.hero-right{
+    width:48%;
+    margin-top: 25px;
+}
+.dashboard{
+  width: 90%;
+  max-width: 600px;
+  box-shadow:0 20px 40px rgba(0,0,0,.12);
+}
+.responsive-img{
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 10px;
+}
+.student-image{
+  width:100%;
+  display:block;
+}
+.hero-right{
+    position: relative;
+}
+
+
+
+.feature-item{
+    flex:1;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    text-align:center;
+}
+
+.feature-icon{
+    width:46px;
+    height:46px;
+    border-radius:14px;
+    background:#eef2ff;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    margin-bottom:10px;
+}
+
+.feature-icon i{
+    color:#4f46e5;
+    font-size:20px;
+}
+
+.feature-item h4{
+    font-size:15px;
+    font-weight:600;
+    line-height:1.5;
+    color:#333;
+}

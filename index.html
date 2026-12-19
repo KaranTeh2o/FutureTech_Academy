@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FutureTech Academy</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="main">
+        <header class="header">
+            <img src="images/logo.png" alt="FutureTech Academy Logo" class="logo">
+           <!-- Navigation -->
+            <h1>Welcome to FutureTech Academy</h1>
+
+        <div class="nav-right">
+            <nav>
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#courses" class="nav-link">Courses</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </nav>
+
+            <!-- Right Buttons -->
+
+            <div class="nav-buttons">
+                <button class="login-btn" onclick="window.location.href='auth.html?form=login'">
+                    <b>Login</b>
+                </button>
+                <button class="signup-btn" onclick="window.location.href='auth.html?form=signup'">
+                    <b>Sign Up</b>
+                </button>
+            </div>
+        </div>
+
+        </header>
+        <!-- ===================== HERO ===================== -->
+
+    <section id="home" class="hero">
+
+        <!-- Left Content -->
+
+        <div class="hero-left">
+
+            <h1>Build Your Future With Technology</h1>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quidem, doloremque quos distinctio iste eveniet, ut vel nobis enim culpa eius deserunt eum consequatur non voluptatem soluta nostrum. Dolore, amet consequuntur.
+            </p>
+
+            <!-- Buttons -->
+
+            <div class="hero-buttons">
+                <button class="primary-btn" onclick="goToAuth();">
+                    Explore Courses
+                    <i class="fa-solid fa-arrow-right"></i>
+                </button>
+                <button class="primary-btn" onclick="goToAuth();">
+                    Join Now
+                    <i class="fa-solid fa-arrow-right"></i>
+                </button>
+            </div>
+
+            
+        </div>
+
+
+        <!-- Right Side -->
+
+        <div class="hero-right">
+
+            <!-- Dashboard -->
+
+            <div class="dashboard">
+                <img src="Images/heroimg.png" alt="Image" class="responsive-img">
+            </div>
+
+        </div>
+
+    </section>
+
+    <section id="features" class="features">
+        <br>
+        <br>
+        <span class="section-tag">FEATURES</span>
+        <h2>Everything You Need to <span>Succeed</span></h2>
+        <p class="section-desc">
+            Powerful resources designed to make your learning journey effective and enjoyable.
+        </p>
+
+        <div class="feature-grid">
+
+            <div class="feature-card">
+                <div class="icon-box purple">
+                    <i class="fa-solid fa-book-open"></i>
+                </div>
+                <div class="card-content">
+                    <h3>Comprehensive Notes</h3>
+                    <p>Well-structured, easy-to-understand notes for all subjects and topics.</p>
+                </div>
+            </div>
+
+            <div class="feature-card">
+                <div class="icon-box purple">
+                    <i class="fa-solid fa-video"></i>
+                </div>
+
+                <div class="card-content">
+                    <h3>Video Lectures</h3>
+                    <p>High-quality video lessons by experienced educators.</p>
+                </div>
+
+            </div>
+
+            <div class="feature-card">
+                <div class="icon-box blue">
+                    <i class="fa-solid fa-file-lines"></i>
+                </div>
+
+                <div class="card-content">
+                    <h3>Previous Year Papers</h3>
+                    <p>Access solved PYQs to understand exam patterns.</p>
+                </div>
+
+            </div>
+
+            <div class="feature-card">
+                <div class="icon-box red">
+                    <i class="fa-solid fa-bullseye"></i>
+                </div>
+
+                <div class="card-content">
+                    <h3>Exam Resources</h3>
+                    <p>Curated study materials and guides to help you score higher.</p>
+                </div>
+
+            </div>
+
+            <div class="feature-card">
+                <div class="icon-box purple">
+                    <i class="fa-solid fa-circle-question"></i>
+                </div>
+
+                <div class="card-content">
+                    <h3>Practice MCQs</h3>
+                    <p>Topic-wise MCQs to test and strengthen your understanding.</p>
+                </div>
+
+            </div>
+
+            <div class="feature-card">
+                <div class="icon-box blue">
+                    <i class="fa-solid fa-chart-column"></i>
+                </div>
+
+                <div class="card-content">
+                    <h3>Analytics Dashboard</h3>
+                    <p>Track your progress with real-time analytics.</p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+        
+        <section class="courses">
+            <h2>Why choose us?</h2>
+            <ul>
+                <li>Expert Instructors</li>
+                <li>Up-to-Date Curriculum</li>
+                <li>Hands-On Experience</li>
+                <li>Career Support</li>
+                <li>Flexible Learning Options</li>
+            </ul>
+        </section>
+        <section class="courses">
+            <h2>Our Courses</h2>
+            <ol>
+                <li>Web Development</li>
+                <li>Data Science</li>
+                <li>Artificial Intelligence</li>
+                <li>Cloud Computing</li>
+                <li>Cybersecurity</li>
+            </ol>
+        </section>
+
+    </div>      
+</body>
+</html>
